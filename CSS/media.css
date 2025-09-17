@@ -1,0 +1,43 @@
+
+ /* Mobile Responsive */
+ @media (max-width: 768px) {
+   .site-header .container {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+   }
+
+   .menu {
+     display: none;
+     position: static;
+     top: 100%;
+     left: 0;
+     right: 0;
+     background: #1e202b;
+     flex-direction: column;
+     padding: 20px;
+     border-radius: 10px;
+   }
+
+   .menu.active {
+     display: flex;
+   }
+
+   .menu li {
+     margin: 5px 0;
+   }
+
+   .forecast {
+     width: 100%;
+   }
+
+   .forecast.today .degree {
+     flex-direction: column;
+     align-items: flex-start;
+   }
+
+   .forecast.today .degree .num {
+     margin-right: 0;
+     margin-bottom: 20px;
+   }
+ } 
